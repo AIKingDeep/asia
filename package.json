@@ -1,0 +1,10 @@
+{
+  "name": "zhiruan-static-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-static.mjs",
+    "preview": "npm run build && npx wrangler pages dev dist"
+  }
+}
